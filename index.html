@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>NEXUS MONEY GAME // SALES MANAGER</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+<div id="prog"></div>
+<div id="cursor-dot" aria-hidden="true"></div>
+<div id="cursor-ring" aria-hidden="true"></div>
+<div id="hud">
+  <div id="htime">--:--</div>
+  <div id="hstat">INITIALIZING...</div>
+  <div>SYS:ONLINE</div>
+</div>
+<div id="depth-scroll-hint">MOVE FORWARD ↓</div>
+
+<!-- PLAYER MODAL OVERLAY -->
+<div id="player-modal">
+  <div id="pm-inner">
+    <div class="pm-corner-t"></div>
+    <div class="pm-corner-b"></div>
+    <button type="button" class="pm-close" aria-label="Закрити">✕ CLOSE</button>
+    <div id="pm-avatar"></div>
+    <div id="pm-name"></div>
+    <div id="pm-role"></div>
+    <div id="pm-stats"></div>
+    <div id="pm-quote"></div>
+    <div class="pm-proof">PROOF — СКРІНИ В TELEGRAM</div>
+  </div>
+</div>
+
+<div id="depth-viewport">
+<div id="depth-stage">
+
+<!-- ======================================================
+     SCREEN 0 — СТАНЬ ЧАСТИНОЮ NEXUS MONEY GAME
+     ====================================================== -->
+<section class="px-scene depth-layer" id="s0">
+  <div class="px-bg" id="bg0">
+    <div class="grid-bg"></div>
+  </div>
+  <div class="ptl" id="pt0"></div>
+  <div class="px-content">
+    <div class="nexus-hero">
+      <div class="nexus-super">// NEXUS RECRUITMENT PROTOCOL //</div>
+      <div class="nexus-title">
+        <span class="nt1">NEXUS</span>
+        <span class="nt2">MONEY GAME</span>
+      </div>
+      <div class="nexus-desc">Закрита команда топових продажників Києва.<br>Стань частиною топ команди</div>
+    </div>
+
+    <div class="team-label">// АКТИВНІ ГРАВЦІ КОМАНДИ //</div>
+    <div class="team-grid" id="team-grid">
+
+      <!-- PLAYER 1 -->
+      <div class="team-card" data-player="0" role="button" tabindex="0">
+        <div class="avatar-wrap">
+          <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" style="image-rendering:pixelated">
+            <!-- PINK WARRIOR -->
+            <rect x="18" y="4" width="12" height="10" fill="#ff2d78"/>
+            <rect x="16" y="6" width="2" height="6" fill="#ff6fa0"/>
+            <rect x="30" y="6" width="2" height="6" fill="#ff6fa0"/>
+            <rect x="20" y="8" width="2" height="2" fill="#0ff"/>
+            <rect x="26" y="8" width="2" height="2" fill="#0ff"/>
+            <rect x="22" y="11" width="4" height="1" fill="#fff"/>
+            <rect x="14" y="14" width="20" height="14" fill="#b400ff"/>
+            <rect x="14" y="14" width="20" height="2" fill="#ff2d78"/>
+            <rect x="10" y="16" width="4" height="10" fill="#b400ff"/>
+            <rect x="34" y="16" width="4" height="10" fill="#b400ff"/>
+            <rect x="16" y="28" width="6" height="12" fill="#7700aa"/>
+            <rect x="26" y="28" width="6" height="12" fill="#7700aa"/>
+            <rect x="14" y="38" width="8" height="4" fill="#ff2d78"/>
+            <rect x="26" y="38" width="8" height="4" fill="#ff2d78"/>
+            <rect x="8" y="24" width="4" height="2" fill="#0ff"/>
+            <rect x="36" y="24" width="4" height="2" fill="#0ff"/>
+          </svg>
+        </div>
+        <div class="tc-name">KATYA_X</div>
+        <div class="tc-role">CLOSER LVL.8</div>
+        <div class="tc-stat">+$6,800 / month<br>↑ TEAM LEAD CANDIDATE</div>
+      </div>
+
+      <!-- PLAYER 2 -->
+      <div class="team-card" data-player="1" role="button" tabindex="0">
+        <div class="avatar-wrap">
+          <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" style="image-rendering:pixelated">
+            <!-- BLUE HACKER -->
+            <rect x="18" y="3" width="12" height="4" fill="#00d4ff"/>
+            <rect x="16" y="7" width="16" height="8" fill="#001a2e"/>
+            <rect x="14" y="5" width="2" height="8" fill="#00d4ff"/>
+            <rect x="32" y="5" width="2" height="8" fill="#00d4ff"/>
+            <rect x="19" y="9" width="3" height="3" fill="#00d4ff"/>
+            <rect x="26" y="9" width="3" height="3" fill="#00d4ff"/>
+            <rect x="22" y="12" width="4" height="1" fill="#00d4ff"/>
+            <rect x="14" y="15" width="20" height="14" fill="#003a5c"/>
+            <rect x="18" y="17" width="12" height="3" fill="#00d4ff" opacity=".5"/>
+            <rect x="18" y="22" width="8" height="2" fill="#00d4ff" opacity=".3"/>
+            <rect x="10" y="17" width="4" height="8" fill="#003a5c"/>
+            <rect x="34" y="17" width="4" height="8" fill="#003a5c"/>
+            <rect x="16" y="29" width="6" height="11" fill="#002540"/>
+            <rect x="26" y="29" width="6" height="11" fill="#002540"/>
+            <rect x="14" y="38" width="8" height="4" fill="#00d4ff"/>
+            <rect x="26" y="38" width="8" height="4" fill="#00d4ff"/>
+          </svg>
+        </div>
+        <div class="tc-name">D3N1S</div>
+        <div class="tc-role">HUNTER LVL.6</div>
+        <div class="tc-stat">+$9,500 / month<br>↑ SENIOR</div>
+      </div>
+
+      <!-- PLAYER 3 -->
+      <div class="team-card" data-player="2" role="button" tabindex="0">
+        <div class="avatar-wrap">
+          <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" style="image-rendering:pixelated">
+            <!-- GREEN SNIPER -->
+            <rect x="18" y="4" width="12" height="10" fill="#0a2a0a"/>
+            <rect x="16" y="6" width="16" height="8" fill="#0f3d0f"/>
+            <rect x="18" y="4" width="12" height="2" fill="#00ff88"/>
+            <rect x="20" y="8" width="2" height="3" fill="#00ff88"/>
+            <rect x="26" y="8" width="2" height="3" fill="#00ff88"/>
+            <rect x="22" y="12" width="4" height="1" fill="#fff"/>
+            <rect x="14" y="14" width="20" height="14" fill="#1a4d1a"/>
+            <rect x="14" y="14" width="20" height="1" fill="#00ff88"/>
+            <rect x="10" y="16" width="4" height="10" fill="#1a4d1a"/>
+            <rect x="34" y="16" width="4" height="10" fill="#1a4d1a"/>
+            <rect x="16" y="28" width="6" height="12" fill="#0f3d0f"/>
+            <rect x="26" y="28" width="6" height="12" fill="#0f3d0f"/>
+            <rect x="14" y="38" width="8" height="4" fill="#00ff88"/>
+            <rect x="26" y="38" width="8" height="4" fill="#00ff88"/>
+            <rect x="36" y="20" width="6" height="2" fill="#00ff88"/>
+          </svg>
+        </div>
+        <div class="tc-name">M4RK</div>
+        <div class="tc-role">SNIPER LVL.7</div>
+        <div class="tc-stat">+$11,800 / month<br>↑ TOP SALES</div>
+      </div>
+
+      <!-- PLAYER 4 -->
+      <div class="team-card" data-player="3" role="button" tabindex="0">
+        <div class="avatar-wrap">
+          <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" style="image-rendering:pixelated">
+            <!-- PURPLE MAGE -->
+            <rect x="19" y="2" width="10" height="4" fill="#b400ff"/>
+            <rect x="17" y="6" width="14" height="2" fill="#d060ff"/>
+            <rect x="16" y="8" width="16" height="8" fill="#2a004a"/>
+            <rect x="20" y="9" width="2" height="3" fill="#d060ff"/>
+            <rect x="26" y="9" width="2" height="3" fill="#d060ff"/>
+            <rect x="21" y="13" width="6" height="1" fill="#ff2d78"/>
+            <rect x="14" y="16" width="20" height="14" fill="#4a0080"/>
+            <rect x="14" y="16" width="4" height="14" fill="#3a0060"/>
+            <rect x="10" y="18" width="4" height="8" fill="#3a0060"/>
+            <rect x="34" y="18" width="4" height="8" fill="#3a0060"/>
+            <rect x="18" y="19" width="12" height="2" fill="#b400ff" opacity=".6"/>
+            <rect x="16" y="30" width="6" height="10" fill="#2a004a"/>
+            <rect x="26" y="30" width="6" height="10" fill="#2a004a"/>
+            <rect x="14" y="38" width="8" height="4" fill="#b400ff"/>
+            <rect x="26" y="38" width="8" height="4" fill="#b400ff"/>
+            <rect x="22" y="22" width="4" height="4" fill="#d060ff" opacity=".4"/>
+          </svg>
+        </div>
+        <div class="tc-name">ALINA_P</div>
+        <div class="tc-role">MAGE LVL.5</div>
+        <div class="tc-stat">+$5,500 / month<br>↑ CLOSER</div>
+      </div>
+
+      <!-- PLAYER 5 -->
+      <div class="team-card" data-player="4" role="button" tabindex="0">
+        <div class="avatar-wrap">
+          <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" style="image-rendering:pixelated">
+            <!-- ORANGE TANK -->
+            <rect x="17" y="4" width="14" height="10" fill="#1a0a00"/>
+            <rect x="15" y="6" width="18" height="8" fill="#2d1100"/>
+            <rect x="17" y="4" width="14" height="2" fill="#ff6600"/>
+            <rect x="20" y="8" width="3" height="3" fill="#ff6600"/>
+            <rect x="26" y="8" width="3" height="3" fill="#ffaa00"/>
+            <rect x="22" y="12" width="4" height="1" fill="#ff6600"/>
+            <rect x="12" y="14" width="24" height="16" fill="#3d1a00"/>
+            <rect x="12" y="14" width="24" height="2" fill="#ff6600"/>
+            <rect x="12" y="28" width="24" height="2" fill="#ff6600"/>
+            <rect x="8" y="16" width="4" height="12" fill="#3d1a00"/>
+            <rect x="36" y="16" width="4" height="12" fill="#3d1a00"/>
+            <rect x="16" y="30" width="7" height="12" fill="#2d1100"/>
+            <rect x="25" y="30" width="7" height="12" fill="#2d1100"/>
+            <rect x="14" y="40" width="9" height="4" fill="#ff6600"/>
+            <rect x="25" y="40" width="9" height="4" fill="#ff6600"/>
+          </svg>
+        </div>
+        <div class="tc-name">V1KTOR</div>
+        <div class="tc-role">TANK LVL.9</div>
+        <div class="tc-stat">+$15,200 / month<br>↑ TEAM LEAD</div>
+      </div>
+
+      <!-- PLAYER 6 — YOU? -->
+      <div class="team-card team-card-vip" data-go="s3" role="button" tabindex="0">
+        <div class="avatar-wrap">
+          <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" style="image-rendering:pixelated">
+            <rect x="18" y="8" width="12" height="14" fill="#111" stroke="#ff2d78" stroke-width="1"/>
+            <rect x="20" y="12" width="3" height="3" fill="#333"/>
+            <rect x="25" y="12" width="3" height="3" fill="#333"/>
+            <text x="24" y="22" font-family="monospace" font-size="7" fill="#ff2d78" text-anchor="middle">?</text>
+            <rect x="14" y="22" width="20" height="14" fill="#0a0a0a" stroke="#ff2d78" stroke-width="1"/>
+            <rect x="10" y="24" width="4" height="8" fill="#0a0a0a" stroke="#ff2d78" stroke-width="1"/>
+            <rect x="34" y="24" width="4" height="8" fill="#0a0a0a" stroke="#ff2d78" stroke-width="1"/>
+            <rect x="16" y="36" width="6" height="8" fill="#0a0a0a" stroke="#ff2d78" stroke-width="1"/>
+            <rect x="26" y="36" width="6" height="8" fill="#0a0a0a" stroke="#ff2d78" stroke-width="1"/>
+            <rect x="20" y="28" width="8" height="3" fill="#ff2d78" opacity=".3"/>
+          </svg>
+        </div>
+        <div class="tc-name" style="color:var(--pink)">VIP SLOT</div>
+        <div class="tc-role">YOUR FUTURE POSITION</div>
+        <div class="tc-stat" style="color:var(--cyan)">+$18,000 / month<br>↑ JOIN THE TEAM</div>
+      </div>
+
+    </div><!-- /team-grid -->
+
+    <div class="s0-cta">
+      <p>// НАТИСНИ НА ГРАВЦЯ ЩОБ ДІЗНАТИСЯ БІЛЬШЕ //</p>
+      <button class="btn" data-go="s3">▶ ПОЧАТИ МІСІЮ</button>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================
+     SCREEN 3 — CLASS SELECT
+     ====================================================== -->
+<section class="px-scene depth-layer" id="s3">
+  <div class="px-bg" id="bg3" style="background:radial-gradient(ellipse at 25% 60%,#0d001f 0%,transparent 65%)"></div>
+  <div class="px-content">
+    <div class="rv">
+      <div class="tag">ПРОФІЛЬ ГРАВЦЯ // 02</div>
+      <div class="h2">ВИБЕРИ СВІЙ КЛАС</div>
+      <div class="sub">Хто ти зараз?</div>
+    </div>
+    <div class="class-list rv" style="transition-delay:.15s">
+
+      <div class="cls-card" data-class="student" role="button" tabindex="0">
+        <div class="cls-avatar">
+          <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" style="image-rendering:pixelated">
+            <rect x="18" y="4" width="12" height="10" fill="#003a5c"/>
+            <rect x="16" y="6" width="16" height="8" fill="#00568a"/>
+            <rect x="18" y="4" width="12" height="2" fill="#00d4ff"/>
+            <rect x="20" y="9" width="2" height="2" fill="#00d4ff"/>
+            <rect x="26" y="9" width="2" height="2" fill="#00d4ff"/>
+            <rect x="22" y="12" width="4" height="1" fill="#fff"/>
+            <rect x="14" y="14" width="20" height="13" fill="#001a2e"/>
+            <rect x="10" y="16" width="4" height="9" fill="#001a2e"/>
+            <rect x="34" y="16" width="4" height="9" fill="#001a2e"/>
+            <rect x="18" y="16" width="12" height="2" fill="#00d4ff" opacity=".5"/>
+            <rect x="16" y="27" width="6" height="11" fill="#001020"/>
+            <rect x="26" y="27" width="6" height="11" fill="#001020"/>
+            <rect x="14" y="36" width="8" height="4" fill="#00d4ff"/>
+            <rect x="26" y="36" width="8" height="4" fill="#00d4ff"/>
+            <rect x="20" y="3" width="8" height="2" fill="#00d4ff"/>
+            <rect x="22" y="1" width="4" height="2" fill="#ffcc00"/>
+          </svg>
+        </div>
+        <div class="cls-info">
+          <div class="cls-name">🎓 СТУДЕНТ</div>
+          <div class="cls-desc">Навчаєшся і хочеш заробляти</div>
+        </div>
+        <div class="cls-arr">›</div>
+      </div>
+
+      <div class="cls-card" data-class="exp" role="button" tabindex="0">
+        <div class="cls-avatar">
+          <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" style="image-rendering:pixelated">
+            <rect x="18" y="4" width="12" height="10" fill="#1a0030"/>
+            <rect x="16" y="6" width="16" height="8" fill="#2a0050"/>
+            <rect x="18" y="4" width="12" height="2" fill="#b400ff"/>
+            <rect x="20" y="9" width="2" height="2" fill="#d060ff"/>
+            <rect x="26" y="9" width="2" height="2" fill="#d060ff"/>
+            <rect x="22" y="12" width="4" height="1" fill="#ff2d78"/>
+            <rect x="14" y="14" width="20" height="13" fill="#4a0080"/>
+            <rect x="10" y="16" width="4" height="9" fill="#3a0060"/>
+            <rect x="34" y="16" width="4" height="9" fill="#3a0060"/>
+            <rect x="16" y="27" width="6" height="11" fill="#2a0050"/>
+            <rect x="26" y="27" width="6" height="11" fill="#2a0050"/>
+            <rect x="14" y="36" width="8" height="4" fill="#b400ff"/>
+            <rect x="26" y="36" width="8" height="4" fill="#b400ff"/>
+            <rect x="18" y="19" width="12" height="2" fill="#b400ff" opacity=".4"/>
+          </svg>
+        </div>
+        <div class="cls-info">
+          <div class="cls-name">💼 Є ДОСВІД</div>
+          <div class="cls-desc">Вже пробував продажі або сервіс</div>
+        </div>
+        <div class="cls-arr">›</div>
+      </div>
+
+      <div class="cls-card" data-class="earn" role="button" tabindex="0">
+        <div class="cls-avatar">
+          <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" style="image-rendering:pixelated">
+            <rect x="18" y="4" width="12" height="10" fill="#2a0a00"/>
+            <rect x="16" y="6" width="16" height="8" fill="#3d1500"/>
+            <rect x="18" y="4" width="12" height="2" fill="#ff6600"/>
+            <rect x="20" y="9" width="2" height="2" fill="#ffaa00"/>
+            <rect x="26" y="9" width="2" height="2" fill="#ffaa00"/>
+            <rect x="22" y="12" width="4" height="1" fill="#ff6600"/>
+            <rect x="12" y="14" width="24" height="13" fill="#3d1500"/>
+            <rect x="12" y="14" width="24" height="2" fill="#ff6600"/>
+            <rect x="8" y="16" width="4" height="9" fill="#3d1500"/>
+            <rect x="36" y="16" width="4" height="9" fill="#3d1500"/>
+            <rect x="16" y="27" width="7" height="11" fill="#2a0a00"/>
+            <rect x="25" y="27" width="7" height="11" fill="#2a0a00"/>
+            <rect x="14" y="36" width="9" height="4" fill="#ff6600"/>
+            <rect x="25" y="36" width="9" height="4" fill="#ff6600"/>
+            <rect x="38" y="18" width="4" height="4" fill="#ffaa00"/>
+          </svg>
+        </div>
+        <div class="cls-info">
+          <div class="cls-name">🚀 ХОЧУ БІЛЬШЕ</div>
+          <div class="cls-desc">Готовий рости і заробляти серйозно</div>
+        </div>
+        <div class="cls-arr">›</div>
+      </div>
+
+    </div>
+    <div class="prof-ok" id="prof-ok">▌ ПРОФІЛЬ ЗАВАНТАЖЕНО ▌</div>
+  </div>
+</section>
+
+<!-- ======================================================
+     SCREEN 4 — ANALYSIS
+     ====================================================== -->
+<section class="px-scene depth-layer" id="s4">
+  <div class="px-bg" id="bg4" style="background:radial-gradient(ellipse at 70% 30%,#001020 0%,transparent 65%)"></div>
+  <div class="px-content">
+    <div class="lvl-tag rv">РІВЕНЬ 1/2</div>
+    <div class="frame rv" style="transition-delay:.1s" id="s4-box">
+      <div class="h2" style="color:var(--blue);text-align:center;margin-bottom:24px;letter-spacing:.15em">АНАЛІЗ КАНДИДАТА</div>
+      <div class="scan-rows">
+        <div class="scan-item">
+          <div class="scan-lbl"><span>ІДЕНТИФІКАЦІЯ</span><span id="sp1">0%</span></div>
+          <div class="bar-bg"><div class="bar-fill bf-b" id="sb1"></div></div>
+        </div>
+        <div class="scan-item">
+          <div class="scan-lbl"><span>ОЦІНКА ПОТЕНЦІАЛУ</span><span id="sp2">0%</span></div>
+          <div class="bar-bg"><div class="bar-fill bf-p" id="sb2"></div></div>
+        </div>
+        <div class="scan-item">
+          <div class="scan-lbl"><span>ПЕРЕВІРКА ПРОФІЛЮ</span><span id="sp3">0%</span></div>
+          <div class="bar-bg"><div class="bar-fill bf-b" id="sb3"></div></div>
+        </div>
+      </div>
+      <div class="mp-lbl">ЗАГАЛЬНИЙ ПРОГРЕС</div>
+      <div class="mp-bg"><div class="mp-fill" id="mpf"></div></div>
+      <div class="mp-pct" id="mpp">0%</div>
+      <div class="done-msg" id="adone">✔ ДОСТУП ДО НАСТУПНОГО ЕТАПУ ОТРИМАНО</div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================
+     STEP 2/2 — READY TO EARN (CTA)
+     ====================================================== -->
+<section class="px-scene depth-layer" id="s5">
+  <div class="px-bg" id="bg5" style="background:radial-gradient(ellipse at 50% 50%,#1a0030 0%,transparent 65%)"></div>
+  <div class="px-content onboard-ready">
+    <div class="lvl-tag rv gs-reveal">РІВЕНЬ 2/2</div>
+    <div class="h2 rv gs-reveal">ГОТОВИЙ ДО ЗАПУСКУ</div>
+    <div class="sub rv gs-reveal">
+      Твій профіль успішно пройшов перевірку.<br>
+      Система підібрала для тебе відповідний шлях заробітку.
+    </div>
+    <button type="button" class="btn-earn-cta rv gs-reveal" id="btn-start-earn">▶ ПОЧАТИ ЗАРОБЛЯТИ</button>
+  </div>
+</section>
+
+<!-- ======================================================
+     MINI-GAME — MAMMOTH HUNT
+     ====================================================== -->
+<section class="px-scene depth-layer" id="sgame">
+  <div class="px-bg" id="bggame" style="background:radial-gradient(ellipse at 50% 35%,#120020 0%,transparent 72%)"></div>
+  <div class="px-content game-wrap">
+    <div class="tag gs-reveal">СИМУЛЯЦІЯ // 03</div>
+    <div class="h2 gs-reveal" style="text-align:center;margin-bottom:6px">ПОЛЮВАННЯ</div>
+    <div class="sub gs-reveal" style="text-align:center;margin-bottom:14px" id="game-sub">Клікни на мамонта — кинь спис</div>
+
+    <div class="hunt-total gs-reveal">
+      <span class="hunt-total-lbl">TOTAL EARNED</span>
+      <span class="hunt-total-val" id="game-total">$0</span>
+    </div>
+
+    <div class="hunt-arena gs-reveal" id="hunt-arena">
+      <div class="hunt-scanlines" aria-hidden="true"></div>
+      <div class="hunt-ground" aria-hidden="true"></div>
+      <div class="hunt-hunter" id="game-hunter" aria-hidden="true"></div>
+      <div class="hunt-spears" id="game-spears" aria-hidden="true"></div>
+      <button type="button" class="hunt-mammoth" id="game-mammoth" aria-label="Атакувати мамонта">
+        <div class="mammoth-hp" aria-hidden="true">
+          <div class="mammoth-hp-fill" id="mammoth-hp"></div>
+        </div>
+        <div class="mammoth-sprite" id="mammoth-sprite"></div>
+      </button>
+      <div class="hunt-fx" id="game-fx" aria-hidden="true"></div>
+      <div class="hunt-floats" id="game-floats" aria-hidden="true"></div>
+    </div>
+
+    <p class="game-hint gs-reveal" id="game-hint">Натисни на мамонта</p>
+
+    <div class="game-payout" id="game-payout" aria-hidden="true">
+      <div class="game-payout-box frame">
+        <div class="game-payout-rule" aria-hidden="true"></div>
+        <h3 class="game-payout-title">ВИПЛАТА ГОТОВА</h3>
+        <div class="game-payout-rule" aria-hidden="true"></div>
+        <p class="game-payout-desc">Ваш дохід успішно сформовано.</p>
+        <p class="game-payout-lbl">Зароблено:</p>
+        <p class="game-payout-sum" id="game-payout-sum">$0</p>
+        <button type="button" class="game-payout-btn" id="game-payout-btn">ОТРИМАТИ ВИПЛАТУ</button>
+        <div class="game-payout-rule" aria-hidden="true"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================
+     APPLICATION FORM
+     ====================================================== -->
+<section class="px-scene depth-layer" id="sform">
+  <div class="px-bg" id="bgform">
+    <div class="grid-bg" style="background-image:
+      linear-gradient(rgba(255,45,120,.03) 1px,transparent 1px),
+      linear-gradient(90deg,rgba(255,45,120,.03) 1px,transparent 1px);
+      background-size:40px 40px"></div>
+  </div>
+  <div class="ptl" id="ptf"></div>
+  <div class="px-content">
+    <div class="ag-text gs-reveal">ACCESS GRANTED</div>
+    <div class="display-h gs-reveal">
+      <span class="dh1">ЗАЯВКА</span>
+      <span class="dh2">В КОМАНДУ</span>
+    </div>
+    <div class="sub gs-reveal" style="text-align:center;margin-bottom:24px">Заповни форму — зв'яжемось з тобою</div>
+
+    <form class="app-form frame gs-reveal" id="app-form" novalidate>
+      <div class="form-group">
+        <label for="f-name">Ім'я *</label>
+        <input type="text" id="f-name" name="name" autocomplete="name" placeholder="Твоє ім'я" required>
+        <span class="form-err" id="err-name"></span>
+      </div>
+      <div class="form-group">
+        <label for="f-phone">Номер телефону *</label>
+        <input type="tel" id="f-phone" name="phone" autocomplete="tel" placeholder="+380..." required>
+        <span class="form-err" id="err-phone"></span>
+      </div>
+      <div class="form-group">
+        <label for="f-tg">Telegram *</label>
+        <input type="text" id="f-tg" name="telegram" placeholder="@username" required>
+        <span class="form-err" id="err-tg"></span>
+      </div>
+      <div class="form-group">
+        <label for="f-age">Вік *</label>
+        <input type="number" id="f-age" name="age" min="16" max="99" placeholder="18" required>
+        <span class="form-err" id="err-age"></span>
+      </div>
+      <button type="submit" class="btn-tg form-submit">▶ ВІДПРАВИТИ ЗАЯВКУ</button>
+      <div class="form-success" id="form-success">
+        ✔ Заявку надіслано! Ми зв'яжемось з тобою найближчим часом.
+      </div>
+    </form>
+  </div>
+  <div class="final-footer">NEXUS MONEY GAME // SALES DIVISION // KYIV // 2025</div>
+</section>
+
+</div><!-- /depth-stage -->
+<div id="depth-vignette" aria-hidden="true"></div>
+</div><!-- /depth-viewport -->
+<div id="depth-spacer" aria-hidden="true"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="js/data.js" defer></script>
+<script src="js/scroll.js" defer></script>
+<script src="js/onboarding.js" defer></script>
+<script src="js/game.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>
